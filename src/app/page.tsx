@@ -1095,7 +1095,7 @@ export default function Blog() {
           <Separator className="my-8" />
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © 2024 DevBlog. All rights reserved.
+              © 2026 DevBlog. Developed by Artl Studio, LLC.
             </p>
             <div className="flex gap-4">
               <Button variant="ghost" size="icon" className="text-emerald-600 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950" asChild>
