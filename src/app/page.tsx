@@ -1046,7 +1046,7 @@ export default function Blog() {
               <Input
                 placeholder="Enter your email"
                 type="email"
-                className="max-w-md bg-white/90 focus-visible:ring-white"
+                className="max-w-md  bg-white text-emerald-600"
               />
               <Button size="lg" className="min-w-[150px] bg-white text-emerald-600 hover:bg-emerald-50">
                 Subscribe Now
